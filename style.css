@@ -123,8 +123,8 @@ h1, h2, h3, .logo {
     left: 0;
     width: 100%;
     height: 100%;
-    /* Injecting relative path */
-    background: url('https://duendefunk.github.io/dise-o/hero_bg.png') no-repeat center center/cover;
+    /* Injecting absolute GitHub raw path */
+    background: url('https://raw.githubusercontent.com/DuendeFunk/dise-o/main/hero_bg.png') no-repeat center center/cover;
     filter: brightness(0.4) contrast(1.2);
     z-index: -1;
     transform: scale(1.05); /* for subtle parallax/animation */
